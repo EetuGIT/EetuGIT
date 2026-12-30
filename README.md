@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="center">My name is Eetu and I'm a self-learning developer, from Finland. 🇫🇮<br>I love programming and mathematics! 🤓</p>
+<p data-importer="text" align="center">My name is Eetu and I'm a self-learning developer, from Finland. 🇫🇮<br>I enjoy programming and mathematics! 🤓</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="center">📚 I'm currently learning the basics of programming.<br>🎯 Goals: To learn well and not die of boredom.<br>💬 Languages: English And Finnish.<br>💻 Operating system: Arch Linux.</p>
+<p data-importer="text" align="center">📚 I'm currently learning basic programming in C.<br>🎯 Goals: To learn while having fun.<br>💬 Languages: English And Finnish.<br>💻 Operating system: Arch Linux.</p>
 
 ###
 
